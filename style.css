@@ -1,0 +1,61 @@
+.container-fluid {
+    background-color: #ebe5d5;
+}
+
+
+.total-saved {
+    background-color: #ebe5d5;
+}
+
+
+.color-2 {
+    background-color: #77daee;
+}
+
+.color-3 {
+
+    background-color: #44444E;
+}
+
+.color-4 {
+    background-color: #f5df9c;
+}
+
+.gift {
+    padding-left: 48px;
+}
+
+.donut-1 {
+    background: conic-gradient(
+        #77daee 0% 70%,               
+  rgb(216, 183, 82) 70% 85%,   
+  #44444E 85% 95%,           
+  rgb(77, 121, 77) 95% 100%  
+    );
+}
+
+.donut-2 {
+    background-color: white;
+    width: 140px;
+    height: 140px;
+}
+
+.circle-text {
+    font-size: 12px;
+}
+
+.bills-1 {
+    background-color: #ebe5d5;
+    border-left: 5px solid green;
+}
+
+.bills-2 {
+    background-color: #ebe5d5;
+    border-left: 5px solid #f5df9c;
+}
+
+.bills-3 {
+    background-color: #ebe5d5;
+    border-left: 5px solid #77daee;
+    padding-bottom: 50px;
+}
